@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Mr. A Wedding Planner & Boutique",
+  "description": "A premium, luxury wedding planning and bridal boutique website based in Fatehpur, Uttar Pradesh, offering bespoke wedding services and elegant outfits.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
